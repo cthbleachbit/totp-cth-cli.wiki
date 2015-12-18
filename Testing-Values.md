@@ -3,16 +3,7 @@ You may use `totp-cth-cli test` to enter test mode, in which you are allowed in 
 How to test?
 ------------
 
-```
-cth451@cth-linux-desktop:~$ totp-cth-cli test
-Using 12345678901234567890 as decoded key.
-timeStamp in seconds:13451
-counter:00000000000001C0
-hmacHash:76277b5a1593a470653681eb24f56a704e751a47
-TOTP:	681281
-Expire:	19 seconds before expiration.
-cth451@cth-linux-desktop:~$ 
-```
+[![asciicast](https://asciinema.org/a/du8octzdukveixoit1vs960t9.png)](https://asciinema.org/a/du8octzdukveixoit1vs960t9)
 
 Here are the sample values. The decoded key is `12345678901234567890` (`GEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQ` base32 encoded)
 
